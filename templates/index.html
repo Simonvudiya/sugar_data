@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sugar Industry Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body class="bg-gray-100">
+    <div class="bg-blue-900 text-white p-6 mb-6">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-4xl font-bold mb-2">Sugar Industry Dashboard</h1>
+            <p class="text-blue-200">Analysis of sugar production, imports, and agricultural metrics</p>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6">
+        <!-- Summary Statistics -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-sm font-semibold text-gray-600 mb-2 uppercase">Total Records</h3>
+                <p id="stat-records" class="text-3xl font-bold text-blue-600">0</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-sm font-semibold text-gray-600 mb-2 uppercase">Average Value</h3>
+                <p id="stat-average" class="text-3xl font-bold text-green-600">0.0</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-sm font-semibold text-gray-600 mb-2 uppercase">Min Value</h3>
+                <p id="stat-min" class="text-3xl font-bold text-yellow-600">0.0</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-sm font-semibold text-gray-600 mb-2 uppercase">Max Value</h3>
+                <p id="stat-max" class="text-3xl font-bold text-red-600">0.0</p>
+            </div>
+        </div>
+
+        <!-- Metric Filter -->
+        <div class="bg-white p-6 rounded-lg shadow mb-8">
+            <label for="metric-filter" class="block text-sm font-semibold text-gray-700 mb-3">Filter by Metric:</label>
+            <select id="metric-filter" class="w-full md:w-1/3 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <option value="">-- Select Metric --</option>
+            </select>
+        </div>
+
+        <!-- Charts -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">Top Producers by Area (Sugar Zones)</h2>
+                <div id="chart-top-area" style="width:100%;height:400px;"></div>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">Production Trend - Kenya</h2>
+                <div id="chart-trend" style="width:100%;height:400px;"></div>
+            </div>
+        </div>
+
+        <!-- Distribution by Metric -->
+        <div class="bg-white p-6 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Data Distribution by Selected Metric</h2>
+            <div id="chart-metric-dist" style="width:100%;height:400px;"></div>
+        </div>
+
+        <!-- Data Table -->
+        <div class="bg-white p-6 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Data Records</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase">Entity</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase">Metric</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase">Year</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase">Value</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase">Type</th>
+                        </tr>
+                    </thead>
+                    <tbody id="data-table-body" class="divide-y divide-gray-200">
+                        <!-- Data will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="text-center text-gray-500 text-sm py-8">
+            <p>Sugar Industry Dashboard | Data from sugar_data.csv</p>
+        </div>
+    </div>
+
+    <script>
+        let allData = [];
+        let currentMetric = null;
+
+        async function loadDashboard() {
+            try {
+                console.log('Loading dashboard data...');
+                
+                // Fetch all data
+                const response = await fetch('/api/sugar/all');
+                allData = await response.json();
+                console.log(`Loaded ${allData.length} records`);
+
+                // Update statistics
+                updateStats();
+
+                // Populate metric dropdown
+                populateMetricFilter();
+
+                // Load initial charts
+                await loadCharts();
+
+                // Populate table with all data
+                populateTable(allData);
+
+            } catch (error) {
+                console.error('Error loading dashboard:', error);
+            }
+        }
+
+        function updateStats() {
+            if (allData.length === 0) {
+                document.getElementById('stat-records').textContent = '0';
+                document.getElementById('stat-average').textContent = '0.0';
+                document.getElementById('stat-min').textContent = '0.0';
+                document.getElementById('stat-max').textContent = '0.0';
+                return;
+            }
+
+            const values = allData.map(item => item.value);
+            const count = values.length;
+            const average = (values.reduce((a, b) => a + b, 0) / count).toFixed(2);
+            const min = Math.min(...values).toFixed(2);
+            const max = Math.max(...values).toFixed(2);
+
+            document.getElementById('stat-records').textContent = count;
+            document.getElementById('stat-average').textContent = average;
+            document.getElementById('stat-min').textContent = min;
+            document.getElementById('stat-max').textContent = max;
+        }
+
+        function populateMetricFilter() {
+            const metrics = [...new Set(allData.map(item => item.metric))].sort();
+            const select = document.getElementById('metric-filter');
+            
+            metrics.forEach(metric => {
+                const option = document.createElement('option');
+                option.value = metric;
+                option.textContent = metric;
+                select.appendChild(option);
+            });
+
+            select.addEventListener('change', () => {
+                currentMetric = select.value;
+                loadCharts();
+            });
+        }
+
+        async function loadCharts() {
+            try {
+                // Chart 1: Top Producers by Area
+                const topProducers = await fetch('/api/sugar/top/producers').then(r => r.json());
+                plotTopProducers(topProducers);
+
+                // Chart 2: Production Trend
+                const trend = await fetch('/api/sugar/production/trend').then(r => r.json());
+                plotTrend(trend);
+
+                // Chart 3: Metric Distribution
+                plotMetricDistribution();
+
+            } catch (error) {
+                console.error('Error loading charts:', error);
+            }
+        }
+
+        function plotTopProducers(data) {
+            const topArea = data.top_by_area || [];
+            
+            const entities = topArea.map(item => item.entity);
+            const values = topArea.map(item => item.value);
+
+            const trace = {
+                x: entities,
+                y: values,
+                type: 'bar',
+                marker: { color: '#3b82f6' }
+            };
+
+            const layout = {
+                margin: { l: 50, r: 50, t: 20, b: 80 },
+                xaxis: { tickangle: -45 },
+                yaxis: { title: 'Area (Ha)' }
+            };
+
+            Plotly.newPlot('chart-top-area', [trace], layout, { responsive: true });
+        }
+
+        function plotTrend(data) {
+            const trend = data.trend || [];
+            
+            if (trend.length === 0) {
+                document.getElementById('chart-trend').innerHTML = '<p class="p-4 text-gray-500">No data available</p>';
+                return;
+            }
+
+            const sortedTrend = trend.sort((a, b) => a.year - b.year);
+            const years = sortedTrend.map(item => item.year);
+            const values = sortedTrend.map(item => item.value);
+
+            const trace = {
+                x: years,
+                y: values,
+                type: 'scatter',
+                mode: 'lines+markers',
+                line: { color: '#10b981', width: 3 },
+                marker: { size: 6 }
+            };
+
+            const layout = {
+                margin: { l: 50, r: 50, t: 20, b: 50 },
+                xaxis: { title: 'Year' },
+                yaxis: { title: 'Production (mt)' }
+            };
+
+            Plotly.newPlot('chart-trend', [trace], layout, { responsive: true });
+        }
+
+        function plotMetricDistribution() {
+            let dataToPlot = allData;
+            if (currentMetric) {
+                dataToPlot = allData.filter(item => item.metric === currentMetric);
+            }
+
+            if (dataToPlot.length === 0) {
+                document.getElementById('chart-metric-dist').innerHTML = '<p class="p-4 text-gray-500">No data for selected metric</p>';
+                return;
+            }
+
+            // Group by entity and sum values
+            const grouped = {};
+            dataToPlot.forEach(item => {
+                if (!grouped[item.entity]) grouped[item.entity] = 0;
+                grouped[item.entity] += item.value;
+            });
+
+            const entities = Object.keys(grouped).sort((a, b) => grouped[b] - grouped[a]);
+            const values = entities.map(e => grouped[e]);
+
+            const trace = {
+                x: entities,
+                y: values,
+                type: 'bar',
+                marker: { color: '#f59e0b' }
+            };
+
+            const layout = {
+                title: currentMetric ? `Distribution: ${currentMetric}` : 'Distribution by Entity',
+                margin: { l: 50, r: 50, t: 50, b: 80 },
+                xaxis: { tickangle: -45 },
+                yaxis: { title: 'Value' }
+            };
+
+            Plotly.newPlot('chart-metric-dist', [trace], layout, { responsive: true });
+        }
+
+        function populateTable(data) {
+            const tbody = document.getElementById('data-table-body');
+            tbody.innerHTML = '';
+
+            data.slice(0, 100).forEach(item => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${item.entity}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${item.metric}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${item.year}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-semibold text-blue-600">${item.value.toLocaleString('en-US', { maximumFractionDigits: 2 })}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">${item.entity_type}</td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+
+        // Initialize dashboard on page load
+        document.addEventListener('DOMContentLoaded', loadDashboard);
+    </script>
+</body>
+</html>

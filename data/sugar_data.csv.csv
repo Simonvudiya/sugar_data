@@ -1,0 +1,221 @@
+Entity,Metric,Year,Value,Entity_Type
+Chemilil,Area under sugarcane (Ha),2023,18970,Sugar Zone
+Chemilil,Area under sugarcane (Ha),2024,19405,Sugar Zone
+Muhoroni,Area under sugarcane (Ha),2023,15256,Sugar Zone
+Muhoroni,Area under sugarcane (Ha),2024,15187,Sugar Zone
+Mumias,Area under sugarcane (Ha),2023,11006,Sugar Zone
+Mumias,Area under sugarcane (Ha),2024,17110,Sugar Zone
+Nzoia,Area under sugarcane (Ha),2023,16934,Sugar Zone
+Nzoia,Area under sugarcane (Ha),2024,16871,Sugar Zone
+South Nyanza,Area under sugarcane (Ha),2023,7129,Sugar Zone
+South Nyanza,Area under sugarcane (Ha),2024,15567,Sugar Zone
+Kibos,Area under sugarcane (Ha),2023,12273,Sugar Zone
+Kibos,Area under sugarcane (Ha),2024,13854,Sugar Zone
+Soin,Area under sugarcane (Ha),2023,2850,Sugar Zone
+Soin,Area under sugarcane (Ha),2024,3200,Sugar Zone
+Butali,Area under sugarcane (Ha),2023,17988,Sugar Zone
+Butali,Area under sugarcane (Ha),2024,20056,Sugar Zone
+West Kenya,Area under sugarcane (Ha),2023,49688,Sugar Zone
+West Kenya,Area under sugarcane (Ha),2024,51800,Sugar Zone
+Miwani,Area under sugarcane (Ha),2023,991,Sugar Zone
+Miwani,Area under sugarcane (Ha),2024,848,Sugar Zone
+Sukari,Area under sugarcane (Ha),2023,29919,Sugar Zone
+Sukari,Area under sugarcane (Ha),2024,30755,Sugar Zone
+Transmara,Area under sugarcane (Ha),2023,13966,Sugar Zone
+Transmara,Area under sugarcane (Ha),2024,13247,Sugar Zone
+Kwale,Area under sugarcane (Ha),2023,7467,Sugar Zone
+Kwale,Area under sugarcane (Ha),2024,8000,Sugar Zone
+Oleipito,Area under sugarcane (Ha),2023,10151,Sugar Zone
+Oleipito,Area under sugarcane (Ha),2024,8525,Sugar Zone
+Busia,Area under sugarcane (Ha),2023,11211,Sugar Zone
+Busia,Area under sugarcane (Ha),2024,13230,Sugar Zone
+Naitiri,Area under sugarcane (Ha),2023,28546,Sugar Zone
+Naitiri,Area under sugarcane (Ha),2024,35272,Sugar Zone
+West Valley,Area under sugarcane (Ha),2023,5671,Sugar Zone
+West Valley,Area under sugarcane (Ha),2024,6705,Sugar Zone
+All companies,Area under sugarcane (Ha),2023,259018,Aggregate
+All companies,Area under sugarcane (Ha),2024,289631,Aggregate
+Chemilil,Area harvested (Ha),2023,2573,Sugar Zone
+Chemilil,Area harvested (Ha),2024,8340,Sugar Zone
+Muhoroni,Area harvested (Ha),2023,2776,Sugar Zone
+Muhoroni,Area harvested (Ha),2024,5023,Sugar Zone
+Mumias,Area harvested (Ha),2023,4091,Sugar Zone
+Mumias,Area harvested (Ha),2024,10162,Sugar Zone
+Nzoia,Area harvested (Ha),2023,2007,Sugar Zone
+Nzoia,Area harvested (Ha),2024,5359,Sugar Zone
+South Nyanza,Area harvested (Ha),2023,4019,Sugar Zone
+South Nyanza,Area harvested (Ha),2024,3907,Sugar Zone
+Kibos,Area harvested (Ha),2023,2811,Sugar Zone
+Kibos,Area harvested (Ha),2024,6118,Sugar Zone
+Butali,Area harvested (Ha),2023,5743,Sugar Zone
+Butali,Area harvested (Ha),2024,12685,Sugar Zone
+Sukari,Area harvested (Ha),2023,18114,Sugar Zone
+Sukari,Area harvested (Ha),2024,13391,Sugar Zone
+Transmara,Area harvested (Ha),2023,7897,Sugar Zone
+Transmara,Area harvested (Ha),2024,6329,Sugar Zone
+West Kenya,Area harvested (Ha),2023,14621,Sugar Zone
+West Kenya,Area harvested (Ha),2024,26697,Sugar Zone
+Oleipito,Area harvested (Ha),2023,3727,Sugar Zone
+Oleipito,Area harvested (Ha),2024,4218,Sugar Zone
+Busia,Area harvested (Ha),2023,3213,Sugar Zone
+Busia,Area harvested (Ha),2024,4845,Sugar Zone
+Naitiri,Area harvested (Ha),2023,9412,Sugar Zone
+Naitiri,Area harvested (Ha),2024,16869,Sugar Zone
+West Valley,Area harvested (Ha),2023,2160,Sugar Zone
+West Valley,Area harvested (Ha),2024,5748,Sugar Zone
+All companies,Area harvested (Ha),2023,83162,Aggregate
+All companies,Area harvested (Ha),2024,134490,Aggregate
+Chemilil,Sugarcane delivered (Tonnes),2023,123879,Sugar Zone
+Chemilil,Sugarcane delivered (Tonnes),2024,425224,Sugar Zone
+Muhoroni,Sugarcane delivered (Tonnes),2023,140303,Sugar Zone
+Muhoroni,Sugarcane delivered (Tonnes),2024,323421,Sugar Zone
+Mumias,Sugarcane delivered (Tonnes),2023,193376,Sugar Zone
+Mumias,Sugarcane delivered (Tonnes),2024,638086,Sugar Zone
+Nzoia,Sugarcane delivered (Tonnes),2023,89457,Sugar Zone
+Nzoia,Sugarcane delivered (Tonnes),2024,267787,Sugar Zone
+South Nyanza,Sugarcane delivered (Tonnes),2023,367022,Sugar Zone
+South Nyanza,Sugarcane delivered (Tonnes),2024,422576,Sugar Zone
+Kibos,Sugarcane delivered (Tonnes),2023,804879,Sugar Zone
+Kibos,Sugarcane delivered (Tonnes),2024,1234757,Sugar Zone
+West Kenya,Sugarcane delivered (Tonnes),2023,728616,Sugar Zone
+West Kenya,Sugarcane delivered (Tonnes),2024,1540116,Sugar Zone
+Butali,Sugarcane delivered (Tonnes),2023,384218,Sugar Zone
+Butali,Sugarcane delivered (Tonnes),2024,883473,Sugar Zone
+Transmara,Sugarcane delivered (Tonnes),2023,1058991,Sugar Zone
+Transmara,Sugarcane delivered (Tonnes),2024,675648,Sugar Zone
+Sukari,Sugarcane delivered (Tonnes),2023,910606,Sugar Zone
+Sukari,Sugarcane delivered (Tonnes),2024,686909,Sugar Zone
+Oleipito,Sugarcane delivered (Tonnes),2023,150798,Sugar Zone
+Oleipito,Sugarcane delivered (Tonnes),2024,190073,Sugar Zone
+Busia,Sugarcane delivered (Tonnes),2023,112790,Sugar Zone
+Busia,Sugarcane delivered (Tonnes),2024,204584,Sugar Zone
+Naitiri,Sugarcane delivered (Tonnes),2023,401010,Sugar Zone
+Naitiri,Sugarcane delivered (Tonnes),2024,1135324,Sugar Zone
+West Valley,Sugarcane delivered (Tonnes),2023,84754,Sugar Zone
+West Valley,Sugarcane delivered (Tonnes),2024,423248,Sugar Zone
+All companies,Sugarcane delivered (Tonnes),2023,5550701,Aggregate
+All companies,Sugarcane delivered (Tonnes),2024,9345498,Aggregate
+Zimbabwe,Sugar imports,2016,14700,Country
+Zimbabwe,Sugar imports,2017,29650,Country
+Zimbabwe,Sugar imports,2018,14775,Country
+Zimbabwe,Sugar imports,2019,52957,Country
+Zimbabwe,Sugar imports,2020,88558,Country
+Zimbabwe,Sugar imports,2021,16951,Country
+Zimbabwe,Sugar imports,2022,6360,Country
+Zimbabwe,Sugar imports,2023,3658,Country
+Zimbabwe,Sugar imports,2024,1186,Country
+Malawi,Sugar imports,2016,2970,Country
+Malawi,Sugar imports,2017,27,Country
+Malawi,Sugar imports,2018,5224,Country
+Malawi,Sugar imports,2019,35143,Country
+Malawi,Sugar imports,2020,31373,Country
+Malawi,Sugar imports,2021,2148,Country
+Malawi,Sugar imports,2023,478,Country
+Zambia,Sugar imports,2015,19625,Country
+Zambia,Sugar imports,2016,14300,Country
+Zambia,Sugar imports,2017,23622,Country
+Zambia,Sugar imports,2018,19666,Country
+Zambia,Sugar imports,2019,34445,Country
+Zambia,Sugar imports,2020,20277,Country
+Zambia,Sugar imports,2021,26190,Country
+Zambia,Sugar imports,2022,7286,Country
+Zambia,Sugar imports,2023,25423,Country
+Egypt,Sugar imports,2015,26672,Country
+Egypt,Sugar imports,2016,139156,Country
+Egypt,Sugar imports,2017,103189,Country
+Egypt,Sugar imports,2018,31098,Country
+Egypt,Sugar imports,2019,39188,Country
+Egypt,Sugar imports,2020,41614,Country
+Egypt,Sugar imports,2021,57513,Country
+Egypt,Sugar imports,2022,52040,Country
+Egypt,Sugar imports,2023,57404,Country
+Egypt,Sugar imports,2024,12779,Country
+Mauritius,Sugar imports,2015,30211,Country
+Mauritius,Sugar imports,2016,27047,Country
+Mauritius,Sugar imports,2017,92302,Country
+Mauritius,Sugar imports,2018,60457,Country
+Mauritius,Sugar imports,2019,89169,Country
+Mauritius,Sugar imports,2020,64832,Country
+Mauritius,Sugar imports,2021,96799,Country
+Mauritius,Sugar imports,2022,72323,Country
+Mauritius,Sugar imports,2023,36212,Country
+Mauritius,Sugar imports,2024,62122,Country
+Sub-total,Sugar imports,2015,118192,Aggregate
+Sub-total,Sugar imports,2016,207467,Aggregate
+Sub-total,Sugar imports,2017,265989,Aggregate
+Sub-total,Sugar imports,2018,133221,Aggregate
+Sub-total,Sugar imports,2019,270701,Aggregate
+Sub-total,Sugar imports,2020,267654,Aggregate
+Sub-total,Sugar imports,2021,207601,Aggregate
+Sub-total,Sugar imports,2022,140510,Aggregate
+Sub-total,Sugar imports,2023,136184,Aggregate
+Sub-total,Sugar imports,2024,80088,Aggregate
+Uganda,Sugar imports,2015,30289,Country
+Uganda,Sugar imports,2016,39109,Country
+Uganda,Sugar imports,2017,26700,Country
+Uganda,Sugar imports,2018,62622,Country
+Uganda,Sugar imports,2019,61652,Country
+Uganda,Sugar imports,2020,28109,Country
+Uganda,Sugar imports,2021,70509,Country
+Uganda,Sugar imports,2022,43538,Country
+Uganda,Sugar imports,2023,42763,Country
+Uganda,Sugar imports,2024,34059,Country
+Kenya,Sugar production (mt),2007,520404,Country
+Kenya,Sugar production (mt),2008,517667,Country
+Kenya,Sugar production (mt),2009,548207,Country
+Kenya,Sugar production (mt),2010,523652,Country
+Kenya,Sugar production (mt),2011,490210,Country
+Kenya,Sugar production (mt),2012,493937,Country
+Kenya,Sugar production (mt),2013,600179,Country
+Kenya,Sugar production (mt),2014,592668,Country
+Kenya,Sugar production (mt),2015,592668,Country
+Kenya,Sugar production (mt),2016,639741,Country
+Kenya,Sugar production (mt),2017,377716,Country
+Kenya,Sugar production (mt),2018,491097,Country
+Kenya,Sugar production (mt),2019,440935,Country
+Kenya,Sugar production (mt),2020,603788,Country
+Kenya,Sugar production (mt),2021,701552,Country
+Kenya,Sugar production (mt),2022,796554,Country
+Kenya,Sugar production (mt),2023,473777,Country
+Kenya,Sugar production (mt),2024,815485,Country
+Kenya,Sugar consumption (mt),2007,741190,Country
+Kenya,Sugar consumption (mt),2008,751523,Country
+Kenya,Sugar consumption (mt),2009,762027,Country
+Kenya,Sugar consumption (mt),2010,772731,Country
+Kenya,Sugar consumption (mt),2011,783660,Country
+Kenya,Sugar consumption (mt),2012,794844,Country
+Kenya,Sugar consumption (mt),2013,841957,Country
+Kenya,Sugar consumption (mt),2014,860084,Country
+Kenya,Sugar consumption (mt),2015,889233,Country
+Kenya,Sugar consumption (mt),2016,978746,Country
+Kenya,Sugar consumption (mt),2017,997944,Country
+Kenya,Sugar consumption (mt),2018,1008703,Country
+Kenya,Sugar consumption (mt),2019,1039729,Country
+Kenya,Sugar consumption (mt),2020,1072414,Country
+Kenya,Sugar consumption (mt),2021,1104442,Country
+Kenya,Sugar consumption (mt),2022,1131129,Country
+Kenya,Sugar consumption (mt),2023,1139895,Country
+Kenya,Sugar consumption (mt),2024,1139895,Country
+Kenya,Sugar imports (mt),2015,247335,Country
+Kenya,Sugar imports (mt),2016,334109,Country
+Kenya,Sugar imports (mt),2017,986619,Country
+Kenya,Sugar imports (mt),2018,284169,Country
+Kenya,Sugar imports (mt),2019,458631,Country
+Kenya,Sugar imports (mt),2020,443393,Country
+Kenya,Sugar imports (mt),2021,426334,Country
+Kenya,Sugar imports (mt),2022,320708,Country
+Kenya,Sugar imports (mt),2023,608178,Country
+Kenya,Sugar imports (mt),2024,339345,Country
+Kenya,Sugar exports (mt),2015,54,Country
+Kenya,Sugar exports (mt),2016,98,Country
+Kenya,Sugar exports (mt),2017,406,Country
+Kenya,Sugar exports (mt),2018,1966,Country
+Kenya,Sugar exports (mt),2019,775,Country
+Kenya,Sugar exports (mt),2020,375,Country
+Kenya,Sugar exports (mt),2021,1196,Country
+Kenya,Sugar exports (mt),2022,359,Country
+Kenya,Sugar exports (mt),2023,474,Country
+Kenya,Sugar exports (mt),2024,489.9,Country
+India,Jaggery imports,2023,58.65,Country
+India,Jaggery imports,2024,14.32,Country
+Italy,Jaggery imports,2024,0.17,Country
